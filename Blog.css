@@ -1,0 +1,80 @@
+body{
+    height: 100%;
+}
+.nav-item a{
+    color: gray;
+}
+.nav-item a:hover{
+    color: white;
+}
+li .dropdown-item:hover{
+    color: black;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    gap: 10px;
+}
+.row{
+    width: 540px;
+}
+.stretched-link:hover{
+    color: red;
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+.stretched-link-1:hover{
+    color: red;
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+.sidecontent{
+    height: 100vh;
+    width: 15vw;
+}
+footer{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.picture-section h1{
+    color: green;
+    text-align: center;
+    text-shadow: 2px 1px 1px gray;
+}
+.pic-img{
+    box-shadow: 15px 15px 15px gray;
+    padding: 10px;
+    gap: 10px;
+    background-color: #FAF8F9 ;
+    align-items: center;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(7 , 1fr);
+}
+span{
+    cursor: pointer;
+}
+span img{
+    width: 200px;
+    height: 150px;
+}
+p .btn{
+    background-color: #198754;
+    outline: none;
+    margin-top: 2px;
+    border: none;
+}
+p .btn:hover{
+    background-color: red;
+}
+.offcanvas-title{
+    height: 35px;
+    width: 150px;
+    border-radius: 20px;
+    text-align: center;
+    background-color: #198754;
+    color: #FAF8F9;
+}
+

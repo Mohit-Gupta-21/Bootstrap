@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact-Us iAnime</title>
+  <link rel="icon" href="logo.jpg">
+  <style>
+    .nav-item a{
+    color: gray;
+    }
+    .nav-item a:hover{
+    color: white;
+    }
+  </style>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR (same as blog.html) -->
+<nav class="navbar navbar-expand-lg bg-dark">
+  <div class="container-fluid ">           
+    <a class="navbar-brand  text-white " href="#">iAnime</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon "></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item ">
+          <a class="nav-link " aria-current="page" href="/Blog.html" >Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-white " href="/contact.html" >Contact Us</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- ABOUT CONTENT -->
+<div class="container my-5">
+    <h2>Contact Us </h2>
+
+<form>
+
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" placeholder="Enter your email address" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">
+      We’ll only use your email to respond to your query.
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">What is your query about?</label>
+    <select class="form-select" aria-label="Select your query">
+      <option selected>Select your query</option>
+      <option value="anime-suggestion">Anime suggestion</option>
+      <option value="website-feedback">Website feedback</option>
+      <option value="content-issue">Report content issue</option>
+      <option value="watch-link">Watch link problem</option>
+      <option value="collaboration">Collaboration request</option>
+      <option value="general">General inquiry</option>
+    </select>
+  </div>
+
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">
+      Are you a fan of anime?
+    </label>
+    <div class="form-text">
+      This helps us understand our anime-loving community better 😊
+    </div>
+  </div>
+
+  <div class="mb-3">
+    <label for="userOpinion" class="form-label">Your Opinions & Views</label>
+    <textarea class="form-control" id="userOpinion" rows="4" placeholder="Share your thoughts, feedback, or anime recommendations here..."></textarea>
+    <div class="form-text">We value your opinions — feel free to express yourself openly.</div>
+  </div>
+
+  <button type="submit" class="btn btn-primary">
+    Submit
+  </button>
+
+</form>
+
+
+</div>
+
+<!-- FOOTER (same style as blog.html) -->
+<footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top container">
+  <p class="col-md-4 mb-0 text-muted">© 2025 iAnime</p>
+
+<section class="justify-content-end" >
+
+  <button type="button" class="btn btn-primary"><li class="nav-item"><a href="/Blog.html" class="nav-link text-white ">Home</a></li></button>
+  <button type="button" class="btn btn-success"><li class="nav-item"><a href="/about.html" class="nav-link text-white ">About</a></li></button>
+  <button type="button" class="btn btn-danger"><li class="nav-item"><a href="/contact.html" class="nav-link text-white ">Contact Us</a></li></button>
+  
+</section>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

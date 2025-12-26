@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iAnime - Heaven for Programmers</title>
+  <link rel="stylesheet" href="Blog.css">
+  <link rel="icon" href="logo.jpg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand text-white" href="#">iAnime</a>
+
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="/Blog.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="/about.html">About</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Types</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Adventure</a></li>
+              <li><a class="dropdown-item" href="#">Romantic</a></li>
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Comedy</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Support</a></li>
+              <li><a class="dropdown-item" href="#">Write for More types</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="/contact.html">Contact Us</a>
+          </li>
+
+        </ul>
+
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search">
+          <button class="btn btn-outline-success " type="submit">Search</button>
+        </form>
+        <div class="mx-2">
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#loginModal" >Login</button>
+          <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#signupModal" >SignUp</button>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+<!-- Login Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="loginModalLabel">Login</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+            <div class="mb-3">
+              <label for="exampleInputEmail1" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+              <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+            </div>
+            <div class="mb-3">
+              <label for="exampleInputPassword1" class="form-label">Password</label>
+              <input type="password" class="form-control" id="exampleInputPassword1">
+            </div>
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="exampleCheck1">
+              <label class="form-check-label" for="exampleCheck1">Save Login info</label>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+       <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Sign Up Modal -->
+<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="signupModalLabel">Sign Up</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label for="exampleInputEmail1" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+              <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+            </div>
+            <div class="mb-3">
+              <label for="exampleInputPassword1" class="form-label">Password</label>
+              <input type="password" class="form-control" id="exampleInputPassword1">
+            </div>
+            <div class="mb-3">
+              <label for="exampleInputPassword1" class="form-label">Confirm Password</label>
+              <input type="password" class="form-control" id="exampleInputPassword1">
+            </div>
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="exampleCheck1">
+              <label class="form-check-label" for="exampleCheck1">Change login details</label>
+            </div>
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+        <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- CAROUSEL -->
+  <div class="layout">
+    <div id="carouselExampleCaptions" class="carousel slide carousel-fade">
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+      </div>
+
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <img src="/Images/11.jpeg" class="d-block w-100" height="500px">
+          <div class="carousel-caption d-none d-md-block">
+            <h2>Welcome to iAnime</h2>
+            <p>Thrills , Drama and Suspense</p>
+            <button class="btn btn-success">Latest</button>
+            <button class="btn btn-primary">Popular</button>
+            <button class="btn btn-danger">Most Watched</button>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="/Images/44.jpg" class="d-block w-100" height="500px">
+          <div class="carousel-caption d-none d-md-block">
+            <h2>Welcome to iAnime</h2>
+            <p>Thrills , Drama and Suspense</p>
+            <button class="btn btn-success">Latest</button>
+            <button class="btn btn-primary">Popular</button>
+            <button class="btn btn-danger">Most Watched</button>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="/Images/77.jpg" class="d-block w-100" height="500px">
+          <div class="carousel-caption d-none d-md-block">
+            <h2>Welcome to iAnime</h2>
+            <p>Thrills , Drama and Suspense</p>
+            <button class="btn btn-success">Latest</button>
+            <button class="btn btn-primary">Popular</button>
+            <button class="btn btn-danger">Most Watched</button>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+
+    </div>
+  </div>
+
+  <div class="container">
+  <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+    <div class="col p-4 d-flex flex-column position-static">
+      <strong class="d-inline-block mb-2 text-primary w-100">World</strong>
+      <h4 class="mb-0">Global Search</h4>
+      <div class="mb-1 text-muted">Nov 15</div>
+      <p class="card-text mb-auto">In Nov-11 , 2023 Naruto becomes world's most watched and searched anime across the world.</p>
+      <a href="https://www.crunchyroll.com/series/GY9PJ5KWR/naruto" class="stretched-link-1 "> Click here to watch</a>
+    </div>
+    <div class="col-auto d-none d-lg-block">
+      <img src="/Images/N.jps.webp" alt="11" class="bd-placeholder-img" width="200" height="250">
+      
+    </div>
+  </div>
+  <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+    <div class="col p-4 d-flex flex-column position-static">
+          <strong class="d-inline-block mb-2 text-success">Categories</strong>
+          <h4 class="mb-0">Action</h4>
+          <div class="mb-1 text-muted">Nov 20</div>
+          <p class="mb-auto">Solo-Leveling becomes the most praised anime because of it's action , thrills and fighting scense.</p>
+          <a href="https://www.crunchyroll.com/series/GDKHZEJ0K/solo-leveling" class="stretched-link"> Click here to watch</a>
+        </div>
+        <div class="col-auto d-none d-lg-block">
+          <img src="/Images/Sung.jpg" alt="11" class="bd-placeholder-img" width="200" height="250">
+          
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      
+      <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+        <div class="col p-4 d-flex flex-column position-static">
+          <strong class="d-inline-block mb-2 text-success">Fav-of-all-time</strong>
+          <h4 class="mb-0">Attack on Titans</h4>
+          <div class="mb-1 text-muted">Nov 25</div>
+          <p class="card-text mb-auto">AOT becomes the god of anime because of it's plot twist , story , characters , concepts and editing.</p>
+          <a href="https://www.crunchyroll.com/series/GR751KNZY/attack-on-titan" class="stretched-link"> Click here to watch</a>
+        </div>
+        <div class="col-auto d-none d-lg-block">
+          <img src="/Images/E-M.jpg" alt="11" class="bd-placeholder-img" width="200" height="250">
+          
+        </div>
+      </div>
+      <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+        <div class="col p-4 d-flex flex-column position-static">
+          <strong class="d-inline-block mb-2 text-primary w-100">All-Rounder</strong>
+          <h4 class="mb-0">Demons Slayer</h4>
+          <div class="mb-1 text-muted">Nov 29</div>
+          <p class="mb-auto">Demons Slayer is a combo of action , adventure , emotions , love and guidance.</p>
+          <a href="https://www.crunchyroll.com/series/GY5P48XEY/demon-slayer-kimetsu-no-yaiba" class="stretched-link-1"> Click here to watch</a>
+        </div>
+        <div class="col-auto d-none d-lg-block">
+          <img src="/Images/Tanjiro.jpg" alt="11" class="bd-placeholder-img" width="200" height="250">
+          
+        </div>
+      </div>
+</div>
+
+  <!-- FEATURED TITLE -->
+  <div class="picture-section">
+    <h1>Featured Anime</h1>
+  </div>
+
+  <!-- FEATURE GRID (UNCHANGED CONTENT) -->
+  <div class="pic-img">
+    <!-- all span blocks remain exactly same as your original -->
+       <span>
+    <img src="/Images/spy.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a1">Spy × Family</button></p>
+    <div class="collapse collapse-horizontal" id="a1"><div class="card card-body" style="width:200px;">Comedy, spy action, and family fun.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/naruto.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a2">Naruto Shippuden</button></p>
+    <div class="collapse collapse-horizontal" id="a2"><div class="card card-body" style="width:200px;">A ninja’s journey to greatness.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/one.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a3">One Piece</button></p>
+    <div class="collapse collapse-horizontal" id="a3"><div class="card card-body" style="width:200px;">Pirates, freedom, adventure.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/aot.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a4">Attack on Titan</button></p>
+    <div class="collapse collapse-horizontal" id="a4"><div class="card card-body" style="width:200px;">Humanity vs Titans.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/demon.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a5">Demon Slayer</button></p>
+    <div class="collapse collapse-horizontal" id="a5"><div class="card card-body" style="width:200px;">Emotion-packed sword fights.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/kaisen.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a6">Jujutsu Kaisen</button></p>
+    <div class="collapse collapse-horizontal" id="a6"><div class="card card-body" style="width:200px;">Curses and sorcerers.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/death.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a7">Death Note</button></p>
+    <div class="collapse collapse-horizontal" id="a7"><div class="card card-body" style="width:200px;">Mind games and justice.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/tokyo.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a8">Tokyo Ghoul</button></p>
+    <div class="collapse collapse-horizontal" id="a8"><div class="card card-body" style="width:200px;">Dark fantasy horror.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/bleach.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a9">Bleach</button></p>
+    <div class="collapse collapse-horizontal" id="a9"><div class="card card-body" style="width:200px;">Soul reapers and battles.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/dragon.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a10">Dragon Ball Super</button></p>
+    <div class="collapse collapse-horizontal" id="a10"><div class="card card-body" style="width:200px;">Power beyond limits.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/clover.hd.webp" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a11">Black Clover</button></p>
+    <div class="collapse collapse-horizontal" id="a11"><div class="card card-body" style="width:200px;">Magic and determination.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/chain.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a12">Chainsaw Man</button></p>
+    <div class="collapse collapse-horizontal" id="a12"><div class="card card-body" style="width:200px;">Wild and brutal action.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/blue.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a13">Blue Lock</button></p>
+    <div class="collapse collapse-horizontal" id="a13"><div class="card card-body" style="width:200px;">Football with ego.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/hero.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a14">My Hero Academia</button></p>
+    <div class="collapse collapse-horizontal" id="a14"><div class="card card-body" style="width:200px;">Heroes in training.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/full.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a15">Fullmetal Alchemist</button></p>
+    <div class="collapse collapse-horizontal" id="a15"><div class="card card-body" style="width:200px;">Alchemy and sacrifice.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/haiyukuu.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a16">Haikyuu</button></p>
+    <div class="collapse collapse-horizontal" id="a16"><div class="card card-body" style="width:200px;">Volleyball passion.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/saga.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a17">Vinland Saga</button></p>
+    <div class="collapse collapse-horizontal" id="a17"><div class="card card-body" style="width:200px;">Vikings and revenge.</div></div>
+  </span>
+
+  <span>
+    <img src="/Images/steins.jpg" width="200">
+    <p><button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#a18">Steins Gate</button></p>
+    <div class="collapse collapse-horizontal" id="a18"><div class="card card-body" style="width:200px;">Time travel masterpiece.</div></div>
+  </span>
+  </div>  
+
+  <!-- FOOTER -->
+  <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+    <p class="col-md-4 mb-0 text-muted">© 2022 Company, Inc</p>
+
+    <section>
+      <button class="btn btn-primary"><a href="/Blog.html" class="nav-link text-white">Home</a></button>
+      <button class="btn btn-success"><a href="/about.html" class="nav-link text-white">About</a></button>
+      <button class="btn btn-danger"><a href="/contact.html" class="nav-link text-white">Contact Us</a></button>
+    </section>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

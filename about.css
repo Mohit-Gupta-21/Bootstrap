@@ -1,0 +1,17 @@
+body{
+    height: 100vh;
+}
+.nav-link{
+    color: gray;
+}
+.nav-item a:hover{
+    color: white;
+}
+.container img{
+    height: 500px;
+    width: 500px;
+}
+footer{
+    margin-left: 20px;
+    margin-right: 20px;
+}
